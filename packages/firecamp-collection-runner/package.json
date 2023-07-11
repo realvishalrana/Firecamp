@@ -10,8 +10,8 @@
   "author": "",
   "license": "",
   "scripts": {
-    "build": "tsup",
-    "build:main": "tsc -p tsconfig.esm.json && tsc -p tsconfig.cjs.json",
+    "build": "node init && tsup",
+    "build:main": "node init && tsc -p tsconfig.esm.json && tsc -p tsconfig.cjs.json",
     "clean": "rimraf dist/",
     "copy-files": "copyfiles -u 1 src/**/*.pem dist/esm && copyfiles -u 1 src/**/*.pem dist/cjs",
     "fix": "run-s fix:*",
